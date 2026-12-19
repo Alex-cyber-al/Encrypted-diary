@@ -26,7 +26,7 @@
 2. Встановити залежності: `flutter pub get`
 3. Запустити додаток: `flutter run -d chrome`
 
-## Відеодемонстрація
+## Відеодемонстрація: https://drive.google.com/file/d/1oU3yNub8SYT6Xha2ZDZWYcy-L-5H95Ow/view?usp=sharing
 
 ## Скріншоти
 
